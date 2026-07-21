@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/aditya_rajput_banner.png" alt="GitHub Banner" width="100%" />
+</p>
+
 # Hi 👋 I'm Aditya Rajput
 
 ### DevOps Engineer | Cloud Engineer | Platform Engineering Enthusiast
