@@ -4,12 +4,11 @@
 
 # Hi 👋 I'm Aditya Rajput
 
-### DevOps Engineer | Cloud Engineer | Platform Engineering Enthusiast
+### DevOps Engineer | Cloud & Kubernetes | Building toward SRE & Platform Engineering
 
-I enjoy building scalable cloud infrastructure, Kubernetes platforms, automation pipelines, and production-ready systems.
-
-Currently expanding my expertise in **Platform Engineering, MLOps, AI Infrastructure, and LLMOps**.
-
+I build and secure cloud-native infrastructure on AWS and Kubernetes for
+enterprise production systems. Currently deepening hands-on skills in
+GPU infrastructure and LLM serving through self-directed projects.
 ---
 
 ## 🚀 About Me
